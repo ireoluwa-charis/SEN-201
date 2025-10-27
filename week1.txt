@@ -1,0 +1,6 @@
+Software engineering is the systematic application of engineering priciples to the 
+development, operation, and maintenance of software systems. It involves using structured methods,
+tools and techniques to ensure that software is reliable, eficient and meets users requirements. 
+The goal of software engineering is to produce high quality software that is cost effective, maintainable
+and scalable. It covers all phases of the software life cycle, including analysis, design, coding, testing 
+and deployment.
